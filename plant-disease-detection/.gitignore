@@ -1,8 +1,0 @@
-.venv/
-__pycache__/
-*.py[cod]
-.streamlit/secrets.toml
-*.onnx
-*.pt
-*.pth
-.DS_Store
